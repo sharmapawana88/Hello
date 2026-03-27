@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Surprise - Secret Letter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="letter">
+  <main class="container fade-in">
+    <h1 style="text-align:center;">A Secret Letter for You</h1>
+    <p style="text-align:center;margin-bottom:1rem;">Click to open the envelope when you’re ready 💌</p>
+    <div class="envelope">
+      <button id="open-letter" class="btn">Open when ready 💌</button>
+      <div id="hidden-letter" class="letter-text" style="display:none;">
+        <p>Dear Didi,</p>
+        <p>You are not just my elder sister, you are my best friend, my guide, and my biggest support system.</p>
+        <p>You’ve always stood with me, even when I didn’t deserve it.</p>
+        <p>Thank you for believing in me, supporting me, and loving me unconditionally.</p>
+        <p>I may not say it often, but I truly admire you.</p>
+        <p>Happy Birthday Bittu❤️</p>
+      </div>
+    </div>
+    <div class="timeline-footer" style="margin-top:1rem;">
+      <a href="final.html" class="btn nav-btn">Final Surprise 🎉</a>
+    </div>
+  </main>
+  <audio id="bg-music" loop>
+    <source src="assets/music.mpeg" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
